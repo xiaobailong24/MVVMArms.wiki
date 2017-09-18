@@ -53,6 +53,9 @@ if (mViewModel != null)
 mBinding.setViewModel(mViewModel);
 ```
 
+## Dagger.Android 层级依赖关系
+[MVVMArms系列 - 最新的 Dagger2.11 多 Module 实战详解](https://github.com/xiaobailong24/DaggerAndroid)
+
 更多内容敬请期待！
 
 
